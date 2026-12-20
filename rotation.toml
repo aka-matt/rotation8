@@ -1,0 +1,8 @@
+symbols = ["QQQ", "SPY", "SOXX", "GLD", "VTV"]
+start_date = 2019-01-01
+end_date = 2026-12-01
+data_dir = "futu_data"
+output_dir = "rotation_results"
+initial_capital = 100000.0
+rebalance = "monthly" # daily, weekly, monthly, quarterly, yearly
+trade_cost_bps = 0.0  # Applied to both purchases and sales
