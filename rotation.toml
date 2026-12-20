@@ -6,3 +6,9 @@ output_dir = "rotation_results"
 initial_capital = 100000.0
 rebalance = "monthly" # daily, weekly, monthly, quarterly, yearly
 trade_cost_bps = 0.0  # Applied to both purchases and sales
+
+# Select "inverse_price_weighting" to compare it with equal weight and buy & hold.
+strategy_type = "equal_weight"
+power = -1.0
+# Optional for inverse_price_weighting. List every selected symbol and sum to 1.
+# base_weights = { QQQ = 0.30, SPY = 0.25, SOXX = 0.20, GLD = 0.15, VTV = 0.10 }
